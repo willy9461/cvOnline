@@ -1,0 +1,155 @@
+body {
+  background-color: rgb(2, 0, 27);
+  color: rgb(193, 193, 195);
+  font-family: "monospace" serif;
+  margin: 0;
+  padding: 2rem 0;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  grid-template-rows: auto 1fr;
+  width: 21cm;
+  min-height: 29.7cm;
+  margin: 0 auto;
+  box-shadow: 0 0 10px rgba(169, 169, 169, 0.5);
+
+  grid-template-areas:
+    "aside header"
+    "aside main";
+}
+
+.header {
+  grid-area: header;
+  background: linear-gradient(to bottom, rgb(61, 59, 81), rgb(40, 39, 54));
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 2rem;
+}
+
+.aside {
+  grid-area: aside;
+  background: linear-gradient(to left, rgb(61, 59, 81), rgb(40, 39, 54));
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.main {
+  grid-area: main;
+  background: linear-gradient(to left, rgb(61, 59, 81), rgb(40, 39, 54));
+  padding: 20px 40px;
+}
+
+
+
+h1 {
+  text-align: center;
+  padding-top: 3rem;
+}
+
+.foto {
+  border-radius: 50%;
+  width: 150px;
+}
+.li {
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.a {
+  text-align: center;
+  text-decoration: none;
+  color: rgb(193, 193, 195);
+}
+
+.contacto {
+  text-align: start;
+  margin-bottom: 20px;
+  margin-top: 50px;
+  width: 80%;
+}
+
+.hr {
+  border: 1px solid rgb(193, 193, 195);
+}
+
+.skills {
+  text-align: start;
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.img + text {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.sobre {
+  padding-top: 5px;
+  max-width: 80ch;
+  text-align: start;
+}
+
+.subtitulo {
+  border-bottom: 2px solid rgb(193, 193, 195);
+  width: auto;
+  display: inline-block;
+}
+.certificaciones {
+  text-align: start;
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.aside ul {
+  padding-inline-start: 20px;
+}
+
+@media (max-width: 800px) {
+  body {
+    padding: 0;
+  }
+
+  .container {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    box-shadow: none;
+
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "header"
+      "aside"
+      "main";
+  }
+
+  .header {
+    padding: 1rem;
+  }
+
+  h1 {
+    padding-top: 1rem;
+  }
+
+  .main {
+    padding: 20px;
+  }
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+}
+
+.info > div:first-child {
+  align-self: center; 
+}
